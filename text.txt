@@ -1,0 +1,12 @@
+tiny-tales/
+├─ backend/
+│  ├─ api/
+│  │  └─ main.py
+│  └─ requirements.txt
+├─ frontend/
+│  ├─ index.html
+│  ├─ privacy.html
+│  └─ success.html
+├─ vercel.json
+├─ .env.example
+└─ DEPLOY.m
